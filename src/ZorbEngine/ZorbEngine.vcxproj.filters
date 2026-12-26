@@ -1,0 +1,567 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="ECS">
+      <UniqueIdentifier>{9e483e95-c0dd-4cb5-ba7b-e4f535be564d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core">
+      <UniqueIdentifier>{728ec488-8d01-40df-883d-7144978e19e8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Platform">
+      <UniqueIdentifier>{2f55b643-5ba7-45ef-b8b0-818db414a83e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Render">
+      <UniqueIdentifier>{668a234b-0136-4ffc-9bfb-4ea36e2ec26f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Input">
+      <UniqueIdentifier>{38f32ef7-cd01-4242-a1fd-848b60f3d497}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Gameplay">
+      <UniqueIdentifier>{d5020f99-c792-4fa6-bae7-b813bc1d7c27}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="World">
+      <UniqueIdentifier>{f6cc087a-014f-4123-9b9d-9ee7efb58b57}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Audio">
+      <UniqueIdentifier>{16b66154-d7b1-40c5-8419-25c5dbc3d083}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="framework.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="pch.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Engine.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ECS\Entity.h">
+      <Filter>ECS</Filter>
+    </ClInclude>
+    <ClInclude Include="core\Logger.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="ECS\Registry.h">
+      <Filter>ECS</Filter>
+    </ClInclude>
+    <ClInclude Include="ECS\System.h">
+      <Filter>ECS</Filter>
+    </ClInclude>
+    <ClInclude Include="core\Time.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="core\GameLoop.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="platform\Window.h">
+      <Filter>Platform</Filter>
+    </ClInclude>
+    <ClInclude Include="render\RenderBackend.h">
+      <Filter>Render</Filter>
+    </ClInclude>
+    <ClInclude Include="platform\SDL2Window.h">
+      <Filter>Platform</Filter>
+    </ClInclude>
+    <ClInclude Include="render\SDL2RenderBackend.h">
+      <Filter>Render</Filter>
+    </ClInclude>
+    <ClInclude Include="input\Input.h">
+      <Filter>Input</Filter>
+    </ClInclude>
+    <ClInclude Include="input\SDL2InputSource.h">
+      <Filter>Input</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\Components.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\LocomotionSystem.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="world\TileMap.h">
+      <Filter>World</Filter>
+    </ClInclude>
+    <ClInclude Include="render\TileMapRenderer.h">
+      <Filter>Render</Filter>
+    </ClInclude>
+    <ClInclude Include="render\Camera2D.h">
+      <Filter>Render</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\PlayerControlSystem.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\CollisionSystem.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\DamageSystem.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\DeathSystem.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\PlayerAttackSystem.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\EnemyPrefab.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\ChasePlayerSystem.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\EnemyAttackSystem.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="render\EntitySpriteRenderer.h">
+      <Filter>Render</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\PlayerHudSystem.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="audio\AudioBackend.h">
+      <Filter>Audio</Filter>
+    </ClInclude>
+    <ClInclude Include="audio\SDLAudioBackend.h">
+      <Filter>Audio</Filter>
+    </ClInclude>
+    <ClInclude Include="world\DungeonGenerator.h">
+      <Filter>World</Filter>
+    </ClInclude>
+    <ClInclude Include="world\SpawnPoints.h">
+      <Filter>World</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\GroundItemPrefab.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\PickupSystem.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\ConsumableSystem.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\WeaponEquipSystem.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\GameFlowSystem.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="world\DungeonLayout.h">
+      <Filter>World</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\SpawnRules.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\LevelProgression.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\LevelExitSystem.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="core\RunMetadata.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="world\FovGrid.h">
+      <Filter>World</Filter>
+    </ClInclude>
+    <ClInclude Include="core\FovCalculator.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\VisibilitySystem.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\LightSourceApi.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\SurvivalDecaySystem.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="core\WorldTime.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="core\DebugOverlay.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="render\DebugOverlayRenderer.h">
+      <Filter>Render</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\DebugOverlayGameplay.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\StatusEffectSystem.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\TimeOfDayEnvironment.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\SurvivalMedItemPrefabs.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\DiseaseSystem.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\RpgExperienceSystem.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\PerkTree.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\PerkUnlockSystem.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\RpgDerivedStatsCalculator.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\RpgWeaponDamage.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="core\RaidDice.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="core\RaidModifiers.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\RaidDiceModifiers.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\ExtractionLoop.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\JigsawInventory.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\Stash.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\RaidLoadout.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\Missions.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\HubRest.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\DebugOverlayExtraction.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="core\Profiler.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="core\SaveLoadModel.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="core\SaveBinary.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\SaveLoadMetaModel.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="core\SaveLoadStreams.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\SaveLoadMeta.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\RpgState.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\WorldSnapshot.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\demo\ZorbEngine.Demo\DemoSaveLoad.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\AiStateMachineSystem.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="world\LightLevelGrid.h">
+      <Filter>World</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\AiPerceptionSystem.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\NoiseModel.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\AiPatrolSystem.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\EncounterSpawner.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\AmbushEncounterSystem.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\AiGroupCoordinationSystem.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="core\FpsCounter.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\InteractionRange.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\NpcPrefabs.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="input\EdgeInputSource.h">
+      <Filter>Input</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\FirearmShootSystem.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\CombatRng.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\CombatTelemetryUtils.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\TargetingHelpers.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\HubUi.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="gameplay\HubTradersRoster.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="ZorbEngine.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="pch.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Engine.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ECS\Entity.cpp">
+      <Filter>ECS</Filter>
+    </ClCompile>
+    <ClCompile Include="core\Logger.cpp">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="core\Time.cpp">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="core\GameLoop.cpp">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="platform\SDL2Window.cpp">
+      <Filter>Platform</Filter>
+    </ClCompile>
+    <ClCompile Include="render\SDL2RenderBackend.cpp">
+      <Filter>Render</Filter>
+    </ClCompile>
+    <ClCompile Include="input\SDL2InputSource.cpp">
+      <Filter>Input</Filter>
+    </ClCompile>
+    <ClCompile Include="gameplay\LocomotionSystem.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="world\TileMap.cpp">
+      <Filter>World</Filter>
+    </ClCompile>
+    <ClCompile Include="render\TileMapRenderer.cpp">
+      <Filter>Render</Filter>
+    </ClCompile>
+    <ClCompile Include="gameplay\PlayerControlSystem.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="gameplay\CollisionSystem.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="gameplay\DamageSystem.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="gameplay\DeathSystem.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="gameplay\PlayerAttackSystem.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="gameplay\EnemyPrefab.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="gameplay\ChasePlayerSystem.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="gameplay\EnemyAttackSystem.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="render\EntitySpriteRenderer.cpp">
+      <Filter>Render</Filter>
+    </ClCompile>
+    <ClCompile Include="gameplay\PlayerHudSystem.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="audio\SDLAudioBackend.cpp">
+      <Filter>Audio</Filter>
+    </ClCompile>
+    <ClCompile Include="world\DungeonGenerator.cpp">
+      <Filter>World</Filter>
+    </ClCompile>
+    <ClCompile Include="world\SpawnPoints.cpp">
+      <Filter>World</Filter>
+    </ClCompile>
+    <ClCompile Include="gameplay\GroundItemPrefab.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="gameplay\PickupSystem.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="gameplay\ConsumableSystem.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="gameplay\WeaponEquipSystem.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="gameplay\GameFlowSystem.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="world\DungeonLayout.cpp">
+      <Filter>World</Filter>
+    </ClCompile>
+    <ClCompile Include="gameplay\LevelExitSystem.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="world\FovGrid.cpp">
+      <Filter>World</Filter>
+    </ClCompile>
+    <ClCompile Include="core\FovCalculator.cpp">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="gameplay\VisibilitySystem.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="gameplay\LightSourceApi.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="gameplay\SurvivalDecaySystem.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="core\WorldTime.cpp">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="render\DebugOverlayRenderer.cpp">
+      <Filter>Render</Filter>
+    </ClCompile>
+    <ClCompile Include="gameplay\DebugOverlayGameplay.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="gameplay\StatusEffectSystem.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="gameplay\TimeOfDayEnvironment.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="gameplay\SurvivalMedItemPrefabs.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="gameplay\DiseaseSystem.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="gameplay\RpgExperienceSystem.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="gameplay\PerkUnlockSystem.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="gameplay\RpgDerivedStatsCalculator.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="gameplay\RpgWeaponDamage.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="core\RaidDice.cpp">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="core\RaidModifiers.cpp">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="gameplay\RaidDiceModifiers.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="gameplay\ExtractionLoop.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="gameplay\JigsawInventory.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="gameplay\RaidLoadout.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="gameplay\Missions.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="gameplay\HubRest.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="gameplay\DebugOverlayExtraction.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="core\Profiler.cpp">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="core\SaveBinary.cpp">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="gameplay\SaveLoadMetaModel.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="gameplay\SaveLoadMeta.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="gameplay\WorldSnapshot.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\demo\ZorbEngine.Demo\DemoSaveLoad.cpp">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="gameplay\AiStateMachineSystem.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="world\LightLevelGrid.cpp">
+      <Filter>World</Filter>
+    </ClCompile>
+    <ClCompile Include="gameplay\AiPerceptionSystem.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="gameplay\AiPatrolSystem.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="gameplay\EncounterSpawner.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="gameplay\AmbushEncounterSystem.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="gameplay\AiGroupCoordinationSystem.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="gameplay\NpcPrefabs.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="gameplay\FirearmShootSystem.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="gameplay\HubUi.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="gameplay\HubTradersRoster.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>

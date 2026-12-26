@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{93bdff04-2bd8-498a-bd6a-5d9db395d8df}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings" />
+  <ImportGroup Label="Shared" />
+  <ImportGroup Label="PropertySheets" />
+  <PropertyGroup Label="UserMacros" />
+  <ItemDefinitionGroup />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <Optimization>Disabled</Optimization>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <WarningLevel>Level3</WarningLevel>
+      <AdditionalIncludeDirectories>$(SolutionDir)src\ZorbEngine;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <SubSystem>Console</SubSystem>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <Optimization>Disabled</Optimization>
+      <PreprocessorDefinitions>X64;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <WarningLevel>Level3</WarningLevel>
+      <AdditionalIncludeDirectories>$(SolutionDir)demo\ZorbEngine.Demo;$(ProjectDir)..\..\external\SDL2\include;$(SolutionDir)src\ZorbEngine;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <SubSystem>Console</SubSystem>
+      <AdditionalLibraryDirectories>$(ProjectDir)..\..\external\SDL2\lib\x64;$(ProjectDir)..\..\external\SDL2_ttf\lib\x64</AdditionalLibraryDirectories>
+      <AdditionalDependencies>SDL2.lib;SDL2main.lib;SDL2_ttf.lib;opengl32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <AdditionalIncludeDirectories>$(SolutionDir)src\ZorbEngine;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <SubSystem>Console</SubSystem>
+      <OptimizeReferences>true</OptimizeReferences>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <PreprocessorDefinitions>X64;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\..\external\SDL2\include;$(SolutionDir)src\ZorbEngine;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <SubSystem>Console</SubSystem>
+      <OptimizeReferences>true</OptimizeReferences>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <AdditionalLibraryDirectories>$(ProjectDir)..\..\external\SDL2\lib\x64;$(ProjectDir)..\..\external\SDL2_ttf\lib\x64</AdditionalLibraryDirectories>
+      <AdditionalDependencies>SDL2.lib;SDL2main.lib;SDL2_ttf.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="pch.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="AiComponentsTests.cpp" />
+    <ClCompile Include="AmbushEncounterTests.cpp" />
+    <ClCompile Include="AudioCoreTests.cpp" />
+    <ClCompile Include="AudioSDLAudioBackendTests.cpp" />
+    <ClCompile Include="Camera2DProjectionTests.cpp" />
+    <ClCompile Include="Camera2DTests.cpp" />
+    <ClCompile Include="CollisionSystemTests.cpp" />
+    <ClCompile Include="CoreDebugOverlayTests.cpp" />
+    <ClCompile Include="CoreFovCalculatorTests.cpp" />
+    <ClCompile Include="CoreGameLoopTests.cpp" />
+    <ClCompile Include="CoreLoggerTests.cpp" />
+    <ClCompile Include="CoreProfilerTests.cpp" />
+    <ClCompile Include="CoreRaidDiceTests.cpp" />
+    <ClCompile Include="CoreRaidModifiersTests.cpp" />
+    <ClCompile Include="CoreRunMetadataRaidDiceTests.cpp" />
+    <ClCompile Include="CoreRunMetadataTests.cpp" />
+    <ClCompile Include="CoreSaveLoadDataModelTests.cpp" />
+    <ClCompile Include="CoreTimeTests.cpp" />
+    <ClCompile Include="CoreWorldTimeTests.cpp" />
+    <ClCompile Include="DebugOverlayExtractionTests.cpp" />
+    <ClCompile Include="DemoIntegrationTests.cpp" />
+    <ClCompile Include="DemoSaveLoadTests.cpp" />
+    <ClCompile Include="DiseasePlaceholderTests.cpp" />
+    <ClCompile Include="DungeonGeneratorTests.cpp" />
+    <ClCompile Include="DungeonTileMapBuilderTests.cpp" />
+    <ClCompile Include="EcsEntityManagerTests.cpp" />
+    <ClCompile Include="EnemyRangedAttackTests.cpp" />
+    <ClCompile Include="EcsRegistryTests.cpp" />
+    <ClCompile Include="EcsSystemSchedulerTests.cpp" />
+    <ClCompile Include="EngineIdentityTests.cpp" />
+    <ClCompile Include="ExtractionInventoryTransferTests.cpp" />
+    <ClCompile Include="ExtractionLoopHubTests.cpp" />
+    <ClCompile Include="ExtractionLoopMetaHardeningTests.cpp" />
+    <ClCompile Include="ExtractionLootTransferTests.cpp" />
+    <ClCompile Include="ExtractionMetaStateTests.cpp" />
+    <ClCompile Include="ExtractionRaidOutcomeTests.cpp" />
+    <ClCompile Include="GameplayAiEncounterIntegrationTests.cpp" />
+    <ClCompile Include="GameplayAiGroupAggressionTests.cpp" />
+    <ClCompile Include="GameplayAimAccuracyHookTests.cpp" />
+    <ClCompile Include="GameplayAiPatrolSystemTests.cpp" />
+    <ClCompile Include="GameplayAiPerceptionHearingTests.cpp" />
+    <ClCompile Include="GameplayAiPerceptionVisionTests.cpp" />
+    <ClCompile Include="GameplayAiStateMachineSystemTests.cpp" />
+    <ClCompile Include="GameplayChasePlayerSystemTests.cpp" />
+    <ClCompile Include="GameplayCombatAudioTests.cpp" />
+    <ClCompile Include="GameplayConsumableSystemTests.cpp" />
+    <ClCompile Include="GameplayDamageSystemTests.cpp" />
+    <ClCompile Include="GameplayDeathSystemTests.cpp" />
+    <ClCompile Include="GameplayDebugOverlayAiTests.cpp" />
+    <ClCompile Include="GameplayDebugOverlayInstrumentationTests.cpp" />
+    <ClCompile Include="GameplayDebugOverlayRaidDiceTests.cpp" />
+    <ClCompile Include="GameplayDebugOverlayTargetingCombatTests.cpp" />
+    <ClCompile Include="GameplayEncounterSpawnerTests.cpp" />
+    <ClCompile Include="GameplayEnemyAttackSystemTests.cpp" />
+    <ClCompile Include="GameplayEnemyPrefabTests.cpp" />
+    <ClCompile Include="GameplayFirearmsDataModelTests.cpp" />
+    <ClCompile Include="GameplayCompactPickupTests.cpp" />
+    <ClCompile Include="GameplayFirearmShootSystemTests.cpp" />
+    <ClCompile Include="GameplayFireControlRofTests.cpp" />
+    <ClCompile Include="GameplayGameFlowSystemTests.cpp" />
+    <ClCompile Include="GameplayHealthTests.cpp" />
+    <ClCompile Include="GameplayHubNpcSpawnTests.cpp" />
+    <ClCompile Include="GameplayInteractableRangeTests.cpp" />
+    <ClCompile Include="GameplayInventoryTests.cpp" />
+    <ClCompile Include="GameplayItemComponentsTests.cpp" />
+    <ClCompile Include="GameplayJigsawInventoryTests.cpp" />
+    <ClCompile Include="GameplayLevelExitSystemTests.cpp" />
+    <ClCompile Include="GameplayNoiseTuningTests.cpp" />
+    <ClCompile Include="GameplayNpcCoreTests.cpp" />
+    <ClCompile Include="GameplayPerkTreeTests.cpp" />
+    <ClCompile Include="GameplayPickupSystemTests.cpp" />
+    <ClCompile Include="GameplayPlayerAimTests.cpp" />
+    <ClCompile Include="GameplayPlayerAttackAimLockTests.cpp" />
+    <ClCompile Include="GameplayPlayerAttackAutotargetCooldownTests.cpp" />
+    <ClCompile Include="GameplayPlayerAttackSystemTests.cpp" />
+    <ClCompile Include="GameplayPlayerHudSystemTests.cpp" />
+    <ClCompile Include="GameplayRaidDiceModifierTests.cpp" />
+    <ClCompile Include="GameplayRpgComponentsTests.cpp" />
+    <ClCompile Include="GameplayRpgDerivedStatsCalculatorTests.cpp" />
+    <ClCompile Include="GameplayRpgExperienceSystemTests.cpp" />
+    <ClCompile Include="GameplayRpgWeaponDamageTests.cpp" />
+    <ClCompile Include="GameplaySpawnPointComponentsTests.cpp" />
+    <ClCompile Include="GameplaySpawnRulesTests.cpp" />
+    <ClCompile Include="GameplayStealthTuningTests.cpp" />
+    <ClCompile Include="GameplaySurvivalConsumableIntegrationTests.cpp" />
+    <ClCompile Include="GameplaySurvivalItemPrefabsTests.cpp" />
+    <ClCompile Include="GameplayWeaponEquipAndDamageScalingTests.cpp" />
+    <ClCompile Include="HubRestTests.cpp" />
+    <ClCompile Include="HubTradersRosterTests.cpp" />
+    <ClCompile Include="HubCommerceTests.cpp" />
+    <ClCompile Include="HubUiTests.cpp" />
+    <ClCompile Include="InputStateTests.cpp" />
+    <ClCompile Include="InputTests.cpp" />
+    <ClCompile Include="InputToggleDebugOverlayTests.cpp" />
+    <ClCompile Include="JigsawInventoryFirearmsShapesTests.cpp" />
+    <ClCompile Include="LightSourceApiTests.cpp" />
+    <ClCompile Include="LocationMelodyTests.cpp" />
+    <ClCompile Include="LocationSelectionAndRoutingTests.cpp" />
+    <ClCompile Include="LocomotionSystemTests.cpp" />
+    <ClCompile Include="MetaSaveLoadTests.cpp" />
+    <ClCompile Include="MetaSnapshotSaveLoadTests.cpp" />
+    <ClCompile Include="PerkUnlockSystemTests.cpp" />
+    <ClCompile Include="PlayerControlSystemTests.cpp" />
+    <ClCompile Include="PreRaidDiceGateTests.cpp" />
+    <ClCompile Include="ProjectileSystemTests.cpp" />
+    <ClCompile Include="RaidContainerMappingTests.cpp" />
+    <ClCompile Include="RaidContainersIntegrationTests.cpp" />
+    <ClCompile Include="RaidLoadoutActiveWeaponSlotTests.cpp" />
+    <ClCompile Include="RaidLoadoutFirearmsEquipRulesTests.cpp" />
+    <ClCompile Include="RaidLoadoutLayoutTests.cpp" />
+    <ClCompile Include="RenderDebugOverlayRendererTests.cpp" />
+    <ClCompile Include="RenderEntitySpriteRendererTests.cpp" />
+    <ClCompile Include="RenderPlatformInterfacesTests.cpp" />
+    <ClCompile Include="OpenGLRenderBackendTests.cpp" />
+    <ClCompile Include="SDL2RenderBackendTests.cpp" />
+    <ClCompile Include="SDL2WindowTests.cpp" />
+    <ClCompile Include="StashDataModelTests.cpp" />
+    <ClCompile Include="StatusEffectsComponentTests.cpp" />
+    <ClCompile Include="StatusEffectSystemTests.cpp" />
+    <ClCompile Include="SurvivalDecaySystemTests.cpp" />
+    <ClCompile Include="SurvivalMedItemPrefabsTests.cpp" />
+    <ClCompile Include="SurvivalStatsTests.cpp" />
+    <ClCompile Include="test.cpp" />
+    <ClCompile Include="pch.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Create</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="TileMapRendererTests.cpp" />
+    <ClCompile Include="TimeOfDayEnvironmentHooksTests.cpp" />
+    <ClCompile Include="VisibilitySystemTests.cpp" />
+    <ClCompile Include="WeaponEquipSystemActiveWeaponSlotComponentTests.cpp" />
+    <ClCompile Include="WeaponEquipSystemWeaponModeFirearmsTests.cpp" />
+    <ClCompile Include="WorldDungeonGeneratorTests.cpp" />
+    <ClCompile Include="WorldDungeonLayoutTests.cpp" />
+    <ClCompile Include="WorldFovGridTests.cpp" />
+    <ClCompile Include="WorldLightLevelGridTests.cpp" />
+    <ClCompile Include="WorldSnapshotTests.cpp" />
+    <ClCompile Include="WorldSpawnPointsTests.cpp" />
+    <ClCompile Include="WorldTileMapTests.cpp" />
+    <ClCompile Include="ZorbEngine.Tests.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\ZorbEngine\ZorbEngine.vcxproj">
+      <Project>{3a001294-87ec-459b-a443-51d6ec5d63bb}</Project>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+    <Import Project="..\..\packages\Microsoft.googletest.v140.windesktop.msvcstl.static.rt-dyn.1.8.1.8\build\native\Microsoft.googletest.v140.windesktop.msvcstl.static.rt-dyn.targets" Condition="Exists('..\..\packages\Microsoft.googletest.v140.windesktop.msvcstl.static.rt-dyn.1.8.1.8\build\native\Microsoft.googletest.v140.windesktop.msvcstl.static.rt-dyn.targets')" />
+  </ImportGroup>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\..\packages\Microsoft.googletest.v140.windesktop.msvcstl.static.rt-dyn.1.8.1.8\build\native\Microsoft.googletest.v140.windesktop.msvcstl.static.rt-dyn.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\..\packages\Microsoft.googletest.v140.windesktop.msvcstl.static.rt-dyn.1.8.1.8\build\native\Microsoft.googletest.v140.windesktop.msvcstl.static.rt-dyn.targets'))" />
+  </Target>
+</Project>

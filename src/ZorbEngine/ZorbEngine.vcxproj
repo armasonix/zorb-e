@@ -1,0 +1,364 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{3a001294-87ec-459b-a443-51d6ec5d63bb}</ProjectGuid>
+    <RootNamespace>ZorbEngine</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0.22621.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ExternalIncludePath>C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\math.h;$(ExternalIncludePath)</ExternalIncludePath>
+    <IncludePath>$(WindowsSDK_IncludePath);C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\math.h;$(IncludePath)</IncludePath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ExternalIncludePath>C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\math.h;$(ExternalIncludePath)</ExternalIncludePath>
+    <IncludePath>$(WindowsSDK_IncludePath);C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\math.h;$(IncludePath)</IncludePath>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_LIB;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>$(SolutionDir)src\ZorbEngine;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>
+      </SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_LIB;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>$(SolutionDir)src\ZorbEngine;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>
+      </SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_LIB;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\..\external\SDL2_ttf\include;$(ProjectDir)..\..\external\SDL2\include;$(SolutionDir)src\ZorbEngine;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>
+      </SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <Lib>
+      <AdditionalDependencies>SDL2.lib;SDL2main.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Lib>
+    <Lib>
+      <AdditionalLibraryDirectories>$(ProjectDir)..\..\external\SDL2_ttf\lib\x64;$(ProjectDir)..\..\external\SDL2\lib\x64</AdditionalLibraryDirectories>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_LIB;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\..\external\SDL2_ttf\include;$(ProjectDir)..\..\external\SDL2\include;$(SolutionDir)src\ZorbEngine;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>
+      </SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <Lib>
+      <AdditionalDependencies>SDL2.lib;SDL2main.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Lib>
+    <Lib>
+      <AdditionalLibraryDirectories>$(ProjectDir)..\..\external\SDL2_ttf\lib\x64;$(ProjectDir)..\..\external\SDL2\lib\x64</AdditionalLibraryDirectories>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="audio\AudioBackend.h" />
+    <ClInclude Include="audio\LocationMelody.h" />
+    <ClInclude Include="audio\SDLAudioBackend.h" />
+    <ClInclude Include="core\DebugOverlay.h" />
+    <ClInclude Include="core\FovCalculator.h" />
+    <ClInclude Include="core\FpsCounter.h" />
+    <ClInclude Include="core\GameLoop.h" />
+    <ClInclude Include="core\Logger.h" />
+    <ClInclude Include="core\Profiler.h" />
+    <ClInclude Include="core\RaidDice.h" />
+    <ClInclude Include="core\RaidModifiers.h" />
+    <ClInclude Include="core\RunMetadata.h" />
+    <ClInclude Include="core\SaveBinary.h" />
+    <ClInclude Include="core\SaveLoadModel.h" />
+    <ClInclude Include="core\SaveLoadStreams.h" />
+    <ClInclude Include="core\Time.h" />
+    <ClInclude Include="core\WorldTime.h" />
+    <ClInclude Include="ECS\Entity.h" />
+    <ClInclude Include="ECS\Registry.h" />
+    <ClInclude Include="ECS\System.h" />
+    <ClInclude Include="framework.h" />
+    <ClInclude Include="Engine.h" />
+    <ClInclude Include="gameplay\AiGroupCoordinationSystem.h" />
+    <ClInclude Include="gameplay\AiPatrolSystem.h" />
+    <ClInclude Include="gameplay\AiPerceptionSystem.h" />
+    <ClInclude Include="gameplay\AiStateMachineSystem.h" />
+    <ClInclude Include="gameplay\AmbushEncounterSystem.h" />
+    <ClInclude Include="gameplay\ChasePlayerSystem.h" />
+    <ClInclude Include="gameplay\CollisionSystem.h" />
+    <ClInclude Include="gameplay\CombatRng.h" />
+    <ClInclude Include="gameplay\CombatTelemetryUtils.h" />
+    <ClInclude Include="gameplay\Components.h" />
+    <ClInclude Include="gameplay\ConsumableSystem.h" />
+    <ClInclude Include="gameplay\DamageSystem.h" />
+    <ClInclude Include="gameplay\DeathSystem.h" />
+    <ClInclude Include="gameplay\DebugOverlayExtraction.h" />
+    <ClInclude Include="gameplay\DebugOverlayGameplay.h" />
+    <ClInclude Include="gameplay\DiseaseSystem.h" />
+    <ClInclude Include="gameplay\EncounterSpawner.h" />
+    <ClInclude Include="gameplay\EnemyAttackSystem.h" />
+    <ClInclude Include="gameplay\EnemyPrefab.h" />
+    <ClInclude Include="gameplay\EnemyRangedAttackSystem.h" />
+    <ClInclude Include="gameplay\ExtractionLoop.h" />
+    <ClInclude Include="gameplay\FirearmShootSystem.h" />
+    <ClInclude Include="gameplay\ProjectileSystem.h" />
+    <ClInclude Include="gameplay\GameFlowSystem.h" />
+    <ClInclude Include="gameplay\GroundItemPrefab.h" />
+    <ClInclude Include="gameplay\HubRest.h" />
+    <ClInclude Include="gameplay\HubTradersRoster.h" />
+    <ClInclude Include="gameplay\HubCommerce.h" />
+    <ClInclude Include="gameplay\HubUi.h" />
+    <ClInclude Include="gameplay\InteractionRange.h" />
+    <ClInclude Include="gameplay\JigsawInventory.h" />
+    <ClInclude Include="gameplay\LevelExitSystem.h" />
+    <ClInclude Include="gameplay\LevelProgression.h" />
+    <ClInclude Include="gameplay\LightSourceApi.h" />
+    <ClInclude Include="gameplay\LocomotionSystem.h" />
+    <ClInclude Include="gameplay\MetaSaveLoadFile.h" />
+    <ClInclude Include="gameplay\Missions.h" />
+    <ClInclude Include="gameplay\SpatialComponents.h" />
+    <ClInclude Include="gameplay\SpriteAppearance.h" />
+    <ClInclude Include="gameplay\SpriteAppearanceSetup.h" />
+    <ClInclude Include="gameplay\NoiseModel.h" />
+    <ClInclude Include="gameplay\NpcPrefabs.h" />
+    <ClInclude Include="gameplay\PerkTree.h" />
+    <ClInclude Include="gameplay\PerkUnlockSystem.h" />
+    <ClInclude Include="gameplay\PickupSystem.h" />
+    <ClInclude Include="gameplay\PlayerAttackSystem.h" />
+    <ClInclude Include="gameplay\PlayerControlSystem.h" />
+    <ClInclude Include="gameplay\PlayerHudSystem.h" />
+    <ClInclude Include="gameplay\RaidDiceModifiers.h" />
+    <ClInclude Include="gameplay\RaidLoadout.h" />
+    <ClInclude Include="gameplay\RpgDerivedStatsCalculator.h" />
+    <ClInclude Include="gameplay\RpgExperienceSystem.h" />
+    <ClInclude Include="gameplay\RpgState.h" />
+    <ClInclude Include="gameplay\RpgWeaponDamage.h" />
+    <ClInclude Include="gameplay\SaveLoadMeta.h" />
+    <ClInclude Include="gameplay\SaveLoadMetaModel.h" />
+    <ClInclude Include="gameplay\SpawnRules.h" />
+    <ClInclude Include="gameplay\Stash.h" />
+    <ClInclude Include="gameplay\StatusEffectSystem.h" />
+    <ClInclude Include="gameplay\SurvivalDecaySystem.h" />
+    <ClInclude Include="gameplay\SurvivalMedItemPrefabs.h" />
+    <ClInclude Include="gameplay\TargetingHelpers.h" />
+    <ClInclude Include="gameplay\TimeOfDayEnvironment.h" />
+    <ClInclude Include="gameplay\VisibilitySystem.h" />
+    <ClInclude Include="gameplay\WeaponEquipSystem.h" />
+    <ClInclude Include="gameplay\WorldSnapshot.h" />
+    <ClInclude Include="input\EdgeInputSource.h" />
+    <ClInclude Include="input\Input.h" />
+    <ClInclude Include="input\SDL2InputSource.h" />
+    <ClInclude Include="pch.h" />
+    <ClInclude Include="platform\SDL2Window.h" />
+    <ClInclude Include="platform\Window.h" />
+    <ClInclude Include="render\Camera2D.h" />
+    <ClInclude Include="render\DebugOverlayRenderer.h" />
+    <ClInclude Include="render\EntitySpriteRenderer.h" />
+    <ClInclude Include="render\RenderBackend.h" />
+    <ClInclude Include="render\OpenGLRenderBackend.h" />
+    <ClInclude Include="render\SDL2RenderBackend.h" />
+    <ClInclude Include="render\TileMapRenderer.h" />
+    <ClInclude Include="world\DungeonGenerator.h" />
+    <ClInclude Include="world\DungeonLayout.h" />
+    <ClInclude Include="world\FovGrid.h" />
+    <ClInclude Include="world\LightLevelGrid.h" />
+    <ClInclude Include="world\SpawnPoints.h" />
+    <ClInclude Include="world\TileMap.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="audio\SDLAudioBackend.cpp" />
+    <ClCompile Include="core\FovCalculator.cpp" />
+    <ClCompile Include="core\GameLoop.cpp" />
+    <ClCompile Include="core\Logger.cpp" />
+    <ClCompile Include="core\Profiler.cpp" />
+    <ClCompile Include="core\RaidDice.cpp" />
+    <ClCompile Include="core\RaidModifiers.cpp" />
+    <ClCompile Include="core\SaveBinary.cpp" />
+    <ClCompile Include="core\Time.cpp" />
+    <ClCompile Include="core\WorldTime.cpp" />
+    <ClCompile Include="ECS\Entity.cpp" />
+    <ClCompile Include="Engine.cpp" />
+    <ClCompile Include="gameplay\AiGroupCoordinationSystem.cpp" />
+    <ClCompile Include="gameplay\AiPatrolSystem.cpp" />
+    <ClCompile Include="gameplay\AiPerceptionSystem.cpp" />
+    <ClCompile Include="gameplay\AiStateMachineSystem.cpp" />
+    <ClCompile Include="gameplay\AmbushEncounterSystem.cpp" />
+    <ClCompile Include="gameplay\ChasePlayerSystem.cpp" />
+    <ClCompile Include="gameplay\CollisionSystem.cpp" />
+    <ClCompile Include="gameplay\ConsumableSystem.cpp" />
+    <ClCompile Include="gameplay\DamageSystem.cpp" />
+    <ClCompile Include="gameplay\DeathSystem.cpp" />
+    <ClCompile Include="gameplay\DebugOverlayExtraction.cpp" />
+    <ClCompile Include="gameplay\DebugOverlayGameplay.cpp" />
+    <ClCompile Include="gameplay\DiseaseSystem.cpp" />
+    <ClCompile Include="gameplay\EncounterSpawner.cpp" />
+    <ClCompile Include="gameplay\EnemyAttackSystem.cpp" />
+    <ClCompile Include="gameplay\EnemyPrefab.cpp" />
+    <ClCompile Include="gameplay\EnemyRangedAttackSystem.cpp" />
+    <ClCompile Include="gameplay\ExtractionLoop.cpp" />
+    <ClCompile Include="gameplay\FirearmShootSystem.cpp" />
+    <ClCompile Include="gameplay\GameFlowSystem.cpp" />
+    <ClCompile Include="gameplay\GroundItemPrefab.cpp" />
+    <ClCompile Include="gameplay\HubRest.cpp" />
+    <ClCompile Include="gameplay\HubTradersRoster.cpp" />
+    <ClCompile Include="gameplay\HubCommerce.cpp" />
+    <ClCompile Include="gameplay\HubUi.cpp" />
+    <ClCompile Include="gameplay\JigsawInventory.cpp" />
+    <ClCompile Include="gameplay\LevelExitSystem.cpp" />
+    <ClCompile Include="gameplay\LightSourceApi.cpp" />
+    <ClCompile Include="gameplay\LocomotionSystem.cpp" />
+    <ClCompile Include="gameplay\MetaSaveLoadFile.cpp" />
+    <ClCompile Include="gameplay\Missions.cpp" />
+    <ClCompile Include="gameplay\SpriteAppearanceSetup.cpp" />
+    <ClCompile Include="gameplay\NpcPrefabs.cpp" />
+    <ClCompile Include="gameplay\PerkUnlockSystem.cpp" />
+    <ClCompile Include="gameplay\PickupSystem.cpp" />
+    <ClCompile Include="gameplay\PlayerAttackSystem.cpp" />
+    <ClCompile Include="gameplay\ProjectileSystem.cpp" />
+    <ClCompile Include="gameplay\PlayerControlSystem.cpp" />
+    <ClCompile Include="gameplay\PlayerHudSystem.cpp" />
+    <ClCompile Include="gameplay\RaidDiceModifiers.cpp" />
+    <ClCompile Include="gameplay\RaidLoadout.cpp" />
+    <ClCompile Include="gameplay\RpgDerivedStatsCalculator.cpp" />
+    <ClCompile Include="gameplay\RpgExperienceSystem.cpp" />
+    <ClCompile Include="gameplay\RpgWeaponDamage.cpp" />
+    <ClCompile Include="gameplay\SaveLoadMeta.cpp" />
+    <ClCompile Include="gameplay\SaveLoadMetaModel.cpp" />
+    <ClCompile Include="gameplay\StatusEffectSystem.cpp" />
+    <ClCompile Include="gameplay\SurvivalDecaySystem.cpp" />
+    <ClCompile Include="gameplay\SurvivalMedItemPrefabs.cpp" />
+    <ClCompile Include="gameplay\TimeOfDayEnvironment.cpp" />
+    <ClCompile Include="gameplay\VisibilitySystem.cpp" />
+    <ClCompile Include="gameplay\WeaponEquipSystem.cpp" />
+    <ClCompile Include="gameplay\WorldSnapshot.cpp" />
+    <ClCompile Include="input\SDL2InputSource.cpp" />
+    <ClCompile Include="pch.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Create</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="platform\SDL2Window.cpp" />
+    <ClCompile Include="render\DebugOverlayRenderer.cpp" />
+    <ClCompile Include="render\EntitySpriteRenderer.cpp" />
+    <ClCompile Include="render\OpenGLRenderBackend.cpp" />
+    <ClCompile Include="render\SDL2RenderBackend.cpp" />
+    <ClCompile Include="render\TileMapRenderer.cpp" />
+    <ClCompile Include="world\DungeonGenerator.cpp" />
+    <ClCompile Include="world\DungeonLayout.cpp" />
+    <ClCompile Include="world\FovGrid.cpp" />
+    <ClCompile Include="world\LightLevelGrid.cpp" />
+    <ClCompile Include="world\SpawnPoints.cpp" />
+    <ClCompile Include="world\TileMap.cpp" />
+    <ClCompile Include="ZorbEngine.cpp" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
