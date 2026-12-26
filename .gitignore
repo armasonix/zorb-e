@@ -1,0 +1,19 @@
+# Visual Studio
+.vs/
+*.vcxproj.user
+
+# build configs
+Debug/
+Release/
+x64/
+x86/
+
+# CMake / build
+CMakeFiles/
+CMakeCache.txt
+build/
+out/
+
+# session logs
+logs/
+logs_test_core/
